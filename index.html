@@ -3,12 +3,62 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css" />
-    <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script><title>ICT Practice 1 Q3</title>
+    <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+    <title>Fairview_ICT10_Q1SkillsTest_Velasco_Cedric</title>
+    <title>Skills Test</title>
+
+    <style>
+        body{
+            background: linear-gradient(#d8f1f8, #b4dce8, #d5dfe1);
+            height: 100vh;
+        }
+    </style>
+
 </head>
+
+<center>
+
 <body>
-    
+
+   <form>
+
+        <label style="font-family: 'Courier New', Courier, monospace; font-size: 25px;">
+            
+            <select id="order" style="font-family: 'Courier New', Courier, monospace; color: #415e66; font-size: 55px; outline: #415e66; border-radius: 10px; border-color: #415e66; background-color: #d2f1fa;">
+                <center>
+                <option value="150" >Affogato</option>
+                <option value="100" >Americano</option>
+                <option value="125" >Caramel Macchiato</option>
+                <option value="125" >Spanish Latte</option>
+                <option value="100" >White Mocha Latte</option>
+                </center>
+            </select>
+        
+        </label>
+
+        <br><br>
+
+    <input type="button" py-click="calculating" value="Calculate the price" style="border-radius: 20px;color: #415e66; font-family: 'Courier New', Courier, monospace; font-size: 35px; border-color: #415e66; background-color: #d2f1fa;">
+
+
+   </form>
+
+   <br>
+
+   <h3>Enter amount here</h3>
+   <input type="number" id="amount" style="font-family: 'Courier New', Courier, monospace; color: #415e66; font-size: 35px; outline: #415e66; border-radius: 10px; border-color: #415e66; background-color: #d2f1fa;">
+
+   <div id="result" style="color:#5a838f; font-size: 35px; font-family: 'Courier New', Courier, monospace;"></div>
+   <py-script src="main.py"></py-script>
+
 </body>
+
+</center>
+
 </html>
